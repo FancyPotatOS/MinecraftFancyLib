@@ -1,0 +1,11 @@
+[project]
+name = "minecraftfancylib"
+version = "0.1.0"
+description = "FancyPotatOS' Minecraft Server Helper Library."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "parsec",
+    "pywin32>=311",
+    "rcon>=2.4.9",
+]
